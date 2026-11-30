@@ -6,6 +6,22 @@
 <title>WishLink — Free Surprise Page Maker: Birthday, Love, Friendship, Anniversary & More (15 Designs, PIN Lock)</title>
 <meta name="description" content="Create a beautiful surprise page in 2 minutes — free. Birthday, love, friendship, New Year, anniversary and invitation pages: choose a design, add photos, lock it with a secret PIN and share one simple link on WhatsApp.">
 <link rel="canonical" href="https://www.wishlink.pp.ua/">
+<script>
+/* Surprise pages (slug or #p= links) stay out of Google — privacy + no thin content. */
+(function(){ if (/^\/[a-zA-Z0-9][a-zA-Z0-9\-]{2,48}$/.test(location.pathname) || /#p=/.test(location.hash)) { var m=document.createElement('meta'); m.name='robots'; m.content='noindex,nofollow'; document.head.appendChild(m); } })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"WishLink","url":"https://www.wishlink.pp.ua/","applicationCategory":"LifestyleApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Create a beautiful surprise page in 2 minutes — free. Birthday, love, friendship, New Year, anniversary and invitation pages: choose a design, add photos, lock it with a secret PIN and share one simple link on WhatsApp."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is WishLink really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Creating and sharing birthday pages is completely free, with no sign-up and no app to install. Free pages carry a small “Made with WishLink” line at the bottom."}},
+{"@type":"Question","name":"How does the person open my surprise?","acceptedAnswer":{"@type":"Answer","text":"You send them one link (WhatsApp works best). The page asks for the secret PIN you chose — tell them the PIN in your message. Once it opens, the celebration starts: music, confetti, cake, your photos, a gift box and your letter."}},
+{"@type":"Question","name":"Can I add our photos?","acceptedAnswer":{"@type":"Answer","text":"Yes — up to 4 photos. They are resized in your browser and stored securely with your page on our servers, then shown as an auto-sliding gallery the birthday person can also swipe through."}},
+{"@type":"Question","name":"Do I need to install an app or create an account?","acceptedAnswer":{"@type":"Answer","text":"No. WishLink works entirely in the browser, on any phone or computer. There are no accounts and no passwords to remember — just the PIN on each page."}},
+{"@type":"Question","name":"What occasions does WishLink support?","acceptedAnswer":{"@type":"Answer","text":"Birthday (15 designs), Love, Best Friend, New Year, Anniversary and Invitation pages are all live. Every design is completely free."}}
+]}
+</script>
 <meta name="monetag" content="bf6b55bf853f780ff9cce7bd26add33e">
 <script>
 /* Monetag ads (Vignette + In-Page Push) — CREATOR pages only.
@@ -216,6 +232,14 @@ footer b{color:var(--teal-d)}
 .studiobtn:hover{border-color:var(--indigo)}
 .demo-btn.big{font-size:19px;padding:17px 42px;min-height:62px;border-radius:999px}
 .phonecap{text-align:center;color:var(--mut);font-size:13px;margin-top:9px}
+.pmock{position:relative;width:248px;margin:32px auto 4px;background:#221018;border-radius:38px;padding:10px;box-shadow:0 24px 50px rgba(87,31,48,.28)}
+.pmock .scr{background:linear-gradient(180deg,#FFF5F8,#fff);border-radius:29px;overflow:hidden;text-align:center;padding:14px 12px 16px}
+.pmock .scr .mini{font-size:11px;letter-spacing:2px;color:var(--mut);font-weight:700}
+.pmock .scr img{width:100%;height:230px;object-fit:cover;border-radius:16px;margin-top:10px;display:block}
+.pmock .scr b{display:block;font-family:'Newsreader',Georgia,serif;font-size:19px;margin-top:12px;color:var(--ink)}
+.pmock .scr .fakebtn{display:inline-block;margin-top:10px;background:var(--teal);color:#fff;font-weight:700;font-size:13.5px;padding:9px 20px;border-radius:999px}
+.pmock .pinchip{position:absolute;top:64px;right:-38px;background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(173,46,93,.22);padding:9px 13px;font-size:13px;font-weight:700;color:var(--ink);transform:rotate(4deg)}
+@media(max-width:420px){.pmock .pinchip{right:-8px}}
 @media(max-width:820px){.hero2{padding-top:36px}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 
@@ -257,6 +281,16 @@ footer b{color:var(--teal-d)}
     <a class="cta" href="#maker">✨ Create your free page</a>
     <p class="demolink"><a href="/#p=eyJuIjoiQXllc2hhIiwiZiI6IlRlYW0gV2lzaExpbmsiLCJwIjoiZGVtbyIsIndjIjoiaGVhcnRmZWx0Iiwid2kiOjAsImxpIjowLCJnaSI6MCwiaW0iOlsiaHR0cHM6Ly93d3cud2lzaGxpbmsucHAudWEvZGVtby1hZnRlci5qcGciLCJodHRwczovL3d3dy53aXNobGluay5wcC51YS9kZW1vLWJlZm9yZS5qcGciXX0" target="_blank" rel="noopener">▶ See a live demo first</a> · PIN: <b>demo</b></p>
     <div class="trust"><span>✅ 100% free</span><span>🔒 Secret PIN lock</span><span>🚫 No app. No sign-up.</span></div>
+    <div class="pmock" aria-hidden="true">
+      <div class="scr">
+        <div class="mini">🎁 WISHLINK SURPRISE</div>
+        <img src="/demo-after.jpg" alt="" loading="lazy">
+        <b>Happy Birthday, Ayesha! 🎂</b>
+        <span class="fakebtn">🎁 Open your gift</span>
+      </div>
+      <div class="pinchip">🔒 Enter PIN ••••</div>
+    </div>
+    <p class="phonecap">This is what they see — your photos, your words, one magical little page.</p>
   </div>
 </section>
 
@@ -423,8 +457,23 @@ footer b{color:var(--teal-d)}
     <a class="postcard" href="/blog-how-to-make-a-birthday-surprise-page.html"><span class="pi">🎂</span><b>How to Make a Birthday Surprise Page Online (Free, in 2 Minutes)</b><p>A step-by-step guide: pick a design, write the wish, add photos, lock it with a PIN and send one link.</p><span class="more">Read the guide →</span></a>
     <a class="postcard" href="/blog-birthday-wishes-for-best-friend.html"><span class="pi">💖</span><b>25 Heartfelt Birthday Wishes for Your Best Friend</b><p>Short, sweet and funny wishes you can copy straight into your surprise page — for every kind of bestie.</p><span class="more">See the wishes →</span></a>
     <a class="postcard" href="/blog-creative-online-birthday-surprises.html"><span class="pi">🎉</span><b>10 Creative Ways to Surprise Someone on Their Birthday Online</b><p>Distance does not have to mean dull. Ten ideas that make a birthday feel personal, even from far away.</p><span class="more">Get inspired →</span></a>
+    <a class="postcard" href="/blog-new-year-wishes-2027.html"><span class="pi">🎆</span><b>Happy New Year 2027 Wishes: 50 Messages for Friends, Family & Love</b><p>Copy-ready New Year wishes — heartfelt, romantic and funny — plus how to send yours as a surprise page.</p><span class="more">See the wishes →</span></a>
+    <a class="postcard" href="/blog-birthday-wishes-roman-urdu.html"><span class="pi">💬</span><b>60 Birthday Wishes in Roman Urdu & Urdu (Copy-Paste for WhatsApp)</b><p>Salgirah mubarak wishes for friends, Ammi, Abbu, bhai and behan — ready to copy and send.</p><span class="more">See the wishes →</span></a>
   </div>
 </section>
+
+<div class="wrap" style="margin-top:26px">
+  <div class="card">
+    <h2>✨ Turn any photo into a birthday scene</h2>
+    <p class="sub">Our AI Photo Studio places your photo into a warm birthday celebration — fairy lights, balloons and a cake — in about a minute. You get <b>20 free credits every day</b>; one AI edit costs 10 credits.</p>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <img src="/demo-before.jpg" alt="A plain photo before the WishLink AI Studio edit" loading="lazy" style="flex:1;min-width:130px;width:100%;max-width:300px;border-radius:14px;border:1.5px solid var(--line)">
+      <div style="font-size:26px;color:var(--teal);font-weight:800">→</div>
+      <img src="/demo-after.jpg" alt="The same photo turned into a birthday celebration scene by WishLink AI Studio" loading="lazy" style="flex:1;min-width:130px;width:100%;max-width:300px;border-radius:14px;border:1.5px solid var(--line)">
+    </div>
+    <a class="studiobtn" href="/studio.html">📸 Try the Photo Studio — 20 free credits daily</a>
+  </div>
+</div>
 
 <footer>
   <p style="margin:0 0 6px"><b style="color:#E8A62E;font-family:'Newsreader',serif;font-size:18px">WishLink</b></p>
@@ -2934,5 +2983,20 @@ else { runViewer(); }
 })();
 </script>
 <script src="/i18n.js"></script>
+<script>
+/* Sticky mobile CTA — creator pages only, never on a surprise page, hides while the maker is on screen. */
+(function(){
+  if (/^\/[a-zA-Z0-9][a-zA-Z0-9\-]{2,48}$/.test(location.pathname) || /#p=/.test(location.hash)) return;
+  if (window.matchMedia && window.matchMedia('(min-width:821px)').matches) return;
+  var bar = document.createElement('a');
+  bar.href = '#maker'; bar.textContent = '✨ Create your free page';
+  bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:90;background:linear-gradient(135deg,#F98BB0,#E0608E);color:#fff;text-align:center;font-weight:700;font-size:16px;padding:14px;border-radius:999px;text-decoration:none;box-shadow:0 12px 28px rgba(173,46,93,.35);display:none';
+  document.body.appendChild(bar);
+  var makerVisible = false, maker = document.getElementById('maker');
+  function upd(){ bar.style.display = (window.scrollY > 420 && !makerVisible) ? 'block' : 'none'; }
+  if ('IntersectionObserver' in window && maker) { new IntersectionObserver(function(e){ makerVisible = e[0].isIntersecting; upd(); }).observe(maker); }
+  window.addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
 </body>
 </html>
