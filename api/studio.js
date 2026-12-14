@@ -13,7 +13,7 @@ const { dbGet, dbSet, dbUpdate, dbRemove, readBody, send, clientIp, rateLimited,
    scene. The request joins a queue in RTDB; the agent picks it up within
    a few minutes and posts the result back (see /api/studio-agent). */
 
-const STYLES = ["midnight", "rose", "royal"];
+const STYLES = ["midnight", "rose", "royal", "male", "baby", "girl", "couple"];
 
 /* analytics counters (best-effort): stats_days/<PKT day>.<field> and
    stats_total.<field> — a stats failure must never break studio work */
