@@ -29,7 +29,7 @@ module.exports = async (req, res) => {
     if (/^[a-zA-Z0-9-]{8,40}$/.test(device)) content.device = device;
     /* occasion: birthday is the default and stays implicit (old records
        have no field); any other known occasion is stored as content.o */
-    const OCCS = ["love", "friendship", "newyear", "anniversary", "invitation", "wedding", "baby", "eid"];
+    const OCCS = ["love", "friendship", "christmas", "newyear", "anniversary", "invitation", "wedding", "baby", "eid"];
     const occ = String(b.o || "birthday");
     if (OCCS.includes(occ)) content.o = occ;
     /* all designs are free (owner order 2026-11-17) — no premium gate */

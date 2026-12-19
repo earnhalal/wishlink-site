@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<defs><radialGradient id="g" cx="50%" cy="0%" r="120%"><stop offset="0%" stop-color="#14532d"/><stop offset="55%" stop-color="#0b2e1f"/><stop offset="100%" stop-color="#071f15"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f6d67c"/><stop offset="100%" stop-color="#e8a62e"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<g fill="#ffffff"><circle cx="60" cy="50" r="4" opacity=".8"/><circle cx="150" cy="110" r="3" opacity=".6"/><circle cx="540" cy="60" r="4" opacity=".8"/><circle cx="470" cy="140" r="3" opacity=".6"/><circle cx="90" cy="220" r="3" opacity=".5"/><circle cx="580" cy="240" r="4" opacity=".7"/><circle cx="230" cy="40" r="3" opacity=".7"/><circle cx="400" cy="36" r="3" opacity=".6"/><circle cx="320" cy="90" r="2.5" opacity=".5"/><circle cx="40" cy="330" r="3" opacity=".5"/><circle cx="610" cy="340" r="3" opacity=".5"/></g>
+<text x="320" y="215" font-size="150" text-anchor="middle">🎄</text>
+<text x="320" y="300" font-family="Georgia,serif" font-size="40" font-weight="bold" fill="url(#gold)" text-anchor="middle">Merry Christmas</text>
+<text x="320" y="342" font-family="Verdana,sans-serif" font-size="19" fill="#ffe9a8" text-anchor="middle">🎁 Tap the gift · falling snow · countdown</text>
+</svg>
