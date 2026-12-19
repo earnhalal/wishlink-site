@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="416" viewBox="0 0 632 416">
+<defs>
+<radialGradient id="bg" cx="50%" cy="0%" r="120%">
+<stop offset="0%" stop-color="#241a52"/><stop offset="55%" stop-color="#120e33"/><stop offset="100%" stop-color="#0d0b22"/>
+</radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#8a6414"/><stop offset="35%" stop-color="#e8a62e"/><stop offset="55%" stop-color="#f6d67c"/><stop offset="75%" stop-color="#e8a62e"/><stop offset="100%" stop-color="#8a6414"/>
+</linearGradient>
+</defs>
+<rect width="632" height="416" fill="url(#bg)"/>
+<g stroke-linecap="round">
+<g stroke="#f6d67c" stroke-width="3"><path d="M110 60v-34M110 60l24-24M110 60h34M110 60l24 24M110 60v34M110 60l-24 24M110 60h-34M110 60l-24-24"/></g>
+<g stroke="#a78bfa" stroke-width="3"><path d="M522 74V36M522 74l27-27M522 74h38M522 74l27 27M522 74v38M522 74l-27 27M522 74h-38M522 74l-27-27"/></g>
+<g stroke="#ff7aa8" stroke-width="2.5"><path d="M452 150v-24M452 150l17-17M452 150h24M452 150l17 17M452 150v24M452 150l-17 17M452 150h-24M452 150l-17-17"/></g>
+<g stroke="#7dd3fc" stroke-width="2.5"><path d="M180 150v-24M180 150l17-17M180 150h24M180 150l17 17M180 150v24M180 150l-17 17M180 150h-24M180 150l-17-17"/></g>
+</g>
+<g fill="#f6d67c"><circle cx="70" cy="180" r="3"/><circle cx="250" cy="60" r="3"/><circle cx="380" cy="44" r="2.5"/><circle cx="570" cy="190" r="3"/><circle cx="90" cy="300" r="2.5"/><circle cx="545" cy="310" r="2.5"/><circle cx="316" cy="36" r="3"/></g>
+<g>
+<rect x="196" y="168" width="240" height="150" rx="14" fill="url(#gold)"/>
+<path d="M196 182 L316 268 L436 182 L436 168 L196 168 Z" fill="#b8860b" opacity="0.55"/>
+<path d="M196 318 L292 240 M436 318 L340 240" stroke="#8a6414" stroke-width="4" fill="none"/>
+<circle cx="316" cy="243" r="26" fill="#7c5cf6" stroke="#f6d67c" stroke-width="4"/>
+<text x="316" y="254" font-family="Georgia,serif" font-size="26" fill="#f6d67c" text-anchor="middle">✦</text>
+</g>
+<text x="316" y="372" font-family="Georgia,serif" font-size="30" fill="#f6d67c" text-anchor="middle">Happy New Year 2027</text>
+</svg>
