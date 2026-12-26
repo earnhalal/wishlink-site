@@ -1,1 +1,9 @@
 google.com, pub-6579894176285907, DIRECT, f08c47fec0942fa0
+ownerdomain=wishlink.pp.ua
+contact=directsales@ezoic.com
+managerdomain=ezoic.ai
+ezoic.ai, 4866103d0a9ed3d67c5dd8a04a993a56, DIRECT
+google.com, pub-6644558441501035, DIRECT, f08c47fec0942fa0
+google.com, pub-1175987143200523, RESELLER, f08c47fec0942fa0
+google.com, pub-4152552776930088, DIRECT, f08c47fec0942fa0
+media.net, 8CAAT6RE8, DIRECT
